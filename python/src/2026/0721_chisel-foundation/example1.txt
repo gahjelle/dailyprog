@@ -1,0 +1,12 @@
+chiselFoundation([5, 3, 7], 4)
+→
+4
+chiselFoundation([10], 0)
+→
+10
+chiselFoundation([2, 2, 2], 1)
+→
+2
+chiselFoundation([1, 100], 50)
+→
+50

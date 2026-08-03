@@ -1,0 +1,30 @@
+[challenge]
+name = "DailyProg"
+url = "https://beta.dailyprog.club/"
+icon = "⭐"
+
+[patterns]
+solve = "dp*{suffix}.py"
+viz = "dpviz*.py"
+input = "input.txt"
+example = "example*.txt"
+
+[code]
+parse_function = "parse_data"
+solve_functions = ["solve"]
+
+[template]
+file_name = "dp{event:04d}{puzzle:04d}.py"
+docstring = "Daily Prog puzzle {event}{puzzle:04d}: {name}."
+
+[template.readme]
+challenge = "{root_dir}/README.template"
+language = "{root_dir}/README.language.template"
+event = "{root_dir}/README.event.template"
+
+[languages.python]
+language_dir = "{root_dir}/python/src"
+icon = "🐍"
+# [languages.elixir]
+# language_dir = "{root_dir}/elixir/lib"
+# icon = "💧"
