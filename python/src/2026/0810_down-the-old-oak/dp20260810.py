@@ -1,10 +1,12 @@
 """Daily Prog puzzle 20260810: Down the Old Oak."""
+
 from typing import TypedDict
 
 
 class Solution(TypedDict):
     answer: int
     visited: list[int]
+
 
 def solve(hollows: list[int], least: int) -> Solution:
     """Solve puzzle.
