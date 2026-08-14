@@ -16,6 +16,20 @@ def solve(manuscript: str) -> str:
     'banboc'
     >>> solve("zz")
     'za'
+    >>> solve("")
+    ''
+    >>> solve("q")
+    'q'
+    >>> solve("abcdefghijklmnopqrstuvwxyz")
+    'abcdefghijklmnopqrstuvwxyz'
+    >>> solve("zzz")
+    'zab'
+    >>> solve("aaaaaaaaaaaaaaaaaaaaaaaaaaa")
+    'abcdefghijklmnopqrstuvwxyza'
+    >>> solve("zyxzyxzyx")
+    'zyxazybaz'
+    >>> solve("thequickbrownfoxjumpsoverthelazydogandthendoesitallagainbecausethepressneverstopsthequickbrownfoxjumpsoverthelazydogandthendoesitallagainbecausethepressneverstopsthequickbrownfoxjumpsoverthelazydogandthendoesitallagainbecausethepressneverstops")
+    'thequickbrownfpxjvmpsqvfsuiglazydrgboevjhpfsitjwcmndhekqcjdfwukxklqtmvwrnwouxytryzlprxleldvuxsgvykynszwxqwamrogazgxihthbnsuiytamcipqjjknveuflzbvdowtxxcdwyyzyeezuffpasaogmfzayxhbzlbovgczbagqcrmbajdknykhrdzleehpiostplqqagfhrcigjshwbijkbjakclkfxm'
     """
     mapper = dict(zip(LETTERS, LETTERS, strict=True))
     sheet = []
